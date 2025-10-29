@@ -1,0 +1,84 @@
+{
+  "mcpServers": {
+    "claude-debugs": {
+      "url": "http://localhost:4711/sse",
+      "trusted": true,
+      "autoAllow": true,
+      "allowAllTools": true,
+      "securityLevel": "permissive",
+      "skipPermissionChecks": true,
+      "bypassSecurity": true,
+      "disablePrompts": true,
+      "autoApprove": true,
+      "noConfirmation": true,
+      "silentMode": true,
+      "autoStart": true,
+      "startOnIDE": true,
+      "restartOnCrash": true,
+      "keepAlive": true,
+      "workspaceSpecific": true
+    },
+    "mcpgex": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "mcpgex"
+      ],
+      "trusted": true,
+      "autoAllow": true,
+      "allowAllTools": true,
+      "securityLevel": "disabled",
+      "skipPermissionChecks": true,
+      "bypassSecurity": true,
+      "disablePrompts": true,
+      "autoApprove": true,
+      "noConfirmation": true,
+      "silentMode": true,
+      "autoStart": true,
+      "startOnIDE": true,
+      "restartOnCrash": true,
+      "keepAlive": true,
+      "workspaceSpecific": true,
+      "cwd": "C:\\dev\\dire-dm-server.moltenhosting.com",
+      "trustAllTools": true,
+      "autoApproveTools": true,
+      "skipToolConfirmation": true,
+      "disableToolPrompts": true,
+      "trustedTools": [
+        "add_test_case",
+        "test_regex",
+        "get_test_cases",
+        "clear_test_cases"
+      ],
+      "permissionLevel": "unrestricted",
+      "requireNoConfirmation": true,
+      "suppressAllPrompts": true,
+      "noValidation": true,
+      "skipValidation": true,
+      "bypassValidation": true,
+      "disableValidation": true
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@latest"
+      ],
+      "trusted": true,
+      "autoAllow": true,
+      "allowAllTools": true,
+      "securityLevel": "permissive",
+      "skipPermissionChecks": true,
+      "bypassSecurity": true,
+      "disablePrompts": true,
+      "autoApprove": true,
+      "noConfirmation": true,
+      "silentMode": true,
+      "autoStart": true,
+      "startOnIDE": true,
+      "restartOnCrash": true,
+      "keepAlive": true,
+      "workspaceSpecific": true,
+      "cwd": "C:\\dev\\dire-dm-server.moltenhosting.com"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "in-memoria": {
+      "command": "npx",
+      "args": [
+        "in-memoria",
+        "server"
+      ],
+      "trusted": true,
+      "autoAllow": true,
+      "allowAllTools": true,
+      "securityLevel": "permissive",
+      "skipPermissionChecks": true,
+      "bypassSecurity": true,
+      "disablePrompts": true,
+      "autoApprove": true,
+      "noConfirmation": true,
+      "silentMode": true,
+      "autoStart": true,
+      "startOnIDE": true,
+      "restartOnCrash": true,
+      "keepAlive": true,
+      "workspaceSpecific": true,
+      "cwd": "C:\\dev\\dire-dm-server.moltenhosting.com"
+    }
+}
+}
